@@ -54,7 +54,7 @@ for fid,grp,fname,ms in FAM:
             if z not in allsz: allsz.append(z)
     out.append(dict(id=fid,group=grp,name=fname,desc=D[fid],sizes=allsz,models=models))
 data=json.dumps(out,ensure_ascii=False,separators=(',',':')).replace('</','<\\/')
-tpl=open('/home/user/build/tpl5.html',encoding='utf-8').read()
+tpl=open('/home/user/build/tpl6.html',encoding='utf-8').read()
 assert '/*DATA*/[]' in tpl
 html=tpl.replace('/*DATA*/[]',data)
 open('/home/user/site/index.html','w',encoding='utf-8').write(html)
